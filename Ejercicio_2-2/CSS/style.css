@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+.roboto {
+  font-family: "Roboto";
+  font-optical-sizing: auto;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+body{
+    background-image: url("../IMG/2.2-fondo.jpg");
+    background-size: cover;
+}
+
+
+.text{
+    background-color: rgba(255, 166, 0, 0.836);
+    width: 30%;
+    height: 320px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 13%;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid black;
+    padding: 20px;
+    font-size: 20px;
+    font-family: "Roboto";
+}
+
+h1{font-size: 30px;}
+
+p{font-weight: bold;}
+
+input{
+    width: 10%;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+div{margin-top: 30px;}
+
+
+.num{
+    font-size: 25px;
+    font-weight: normal;
+    margin-top: 10px;
+}
+
+button{
+    padding: 5px; 
+    margin-bottom: 15px;
+}
